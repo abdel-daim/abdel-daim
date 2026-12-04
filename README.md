@@ -1,0 +1,27 @@
+# Prof. Mohamed M. Abdel-Daim, Ph.D.
+**Professor of Pharmacology, Toxicology, and Pharmacogenomics**
+
+## 🔬 Research Interests
+- Pharmacology & Toxicology (experimental, environmental, veterinary)
+- Molecular Pharmacology
+- Pharmacogenomics
+
+## 🏆 Highlights
+- Highly Cited Researcher (Clarivate, 2023)
+- Top-ranked researcher in Pharmacy & Pharmaceutical Sciences (AD Scientific Index 2024–2026)
+- 500+ ISI-indexed publications | h-index 101
+- Ph.D., Kobe University Graduate School of Medicine, Japan (2010)
+
+## 🎓 Teaching
+Course Director of Pharmacology, Toxicology, and Pharmacogenomics
+
+## 🛠️ On GitHub
+Open educational and research tools in:
+- Pharmacogenomics
+- Research Methodology
+- AI in Research
+
+> ⚠️ All scientific content shared here is for educational purposes only and does not replace consultation with qualified healthcare professionals.
+
+## 📫 Links
+- [Google Scholar](https://scholar.google.com/citations?user=ptRhmSsAAAAJ&hl=en)
