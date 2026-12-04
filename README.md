@@ -1,4 +1,4 @@
-# Prof. Mohamed M. Abdel-Daim, Ph.D.
+# Mohamed M. Abdel-Daim, Ph.D.
 **Professor of Pharmacology, Toxicology, and Pharmacogenomics**
 
 ## 🔬 Research Interests
