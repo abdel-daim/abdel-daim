@@ -34,4 +34,6 @@ Simplifying pharmacology, toxicology, and One Health — Arabic & English
 ## 📫 Links
 - 🌐 [Academic website](https://abdel-daim.github.io)
 - ▶️ [YouTube — @ProfMohamedAbdelDaim](https://www.youtube.com/@ProfMohamedAbdelDaim)
+- 📘 [Facebook — كتاب وفكرة](https://www.facebook.com/KitabWaFikra/)
+- [ORCID](https://orcid.org/0000-0002-4341-2713) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=24764783600) · [ResearchGate](https://www.researchgate.net/profile/Mohamed-Abdel-Daim) · [LinkedIn](https://www.linkedin.com/in/mohamed-abdel-daim-60851238/)
 - [Google Scholar](https://scholar.google.com/citations?user=ptRhmSsAAAAJ&hl=en)
