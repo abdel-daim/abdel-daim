@@ -23,8 +23,15 @@ Open educational and research tools in:
 - Research Methodology
 - AI in Research
 
+## ▶️ Educational Videos
+Simplifying pharmacology, toxicology, and One Health — Arabic & English
+- [Opioids Masterclass | Pharmacology, Toxicology & CYP2D6 Pharmacogenomics](https://www.youtube.com/watch?v=pCIhswBNDeg)
+- [Salicylate (Aspirin) Toxicity | Clinical Case, ABG Interpretation & Management](https://www.youtube.com/watch?v=fltyvxDwTyY)
+- [Arsenic: From Poison to Cancer Treatment](https://www.youtube.com/watch?v=-EO2hzY8aEI)
+
 > ⚠️ All scientific content shared here is for educational purposes only and does not replace consultation with qualified healthcare professionals.
 
 ## 📫 Links
 - 🌐 [Academic website](https://abdel-daim.github.io)
+- ▶️ [YouTube — @ProfMohamedAbdelDaim](https://www.youtube.com/@ProfMohamedAbdelDaim)
 - [Google Scholar](https://scholar.google.com/citations?user=ptRhmSsAAAAJ&hl=en)
