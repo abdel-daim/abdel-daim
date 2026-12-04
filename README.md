@@ -13,7 +13,8 @@
 - Ph.D., Kobe University Graduate School of Medicine, Japan (2010)
 
 ## 🎓 Teaching
-Course Director of Pharmacology, Toxicology, and Pharmacogenomics
+- Course Director of Pharmacology, Toxicology, Pharmacogenomics, and Biomedical Research Methodology
+- Biomedical Research Methodology: basic & clinical research for undergraduate and postgraduate students
 
 ## 🛠️ On GitHub
 Open educational and research tools in:
@@ -24,4 +25,5 @@ Open educational and research tools in:
 > ⚠️ All scientific content shared here is for educational purposes only and does not replace consultation with qualified healthcare professionals.
 
 ## 📫 Links
+- 🌐 [Academic website](https://abdel-daim.github.io)
 - [Google Scholar](https://scholar.google.com/citations?user=ptRhmSsAAAAJ&hl=en)
