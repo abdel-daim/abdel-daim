@@ -9,7 +9,7 @@
 ## 🏆 Highlights
 - Highly Cited Researcher (Clarivate, 2023)
 - Top-ranked researcher in Pharmacy & Pharmaceutical Sciences (AD Scientific Index 2024–2026)
-- 500+ ISI-indexed publications | h-index 101
+- 500+ ISI-indexed publications | 38,000+ citations | h-index 103 (Google Scholar)
 - Ph.D., Kobe University Graduate School of Medicine, Japan (2010)
 
 ## 🎓 Teaching
