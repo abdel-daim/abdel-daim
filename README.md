@@ -18,6 +18,7 @@
 
 ## 🛠️ On GitHub
 Open educational and research tools in:
+- Pharmacology & Toxicology
 - Pharmacogenomics
 - Research Methodology
 - AI in Research
